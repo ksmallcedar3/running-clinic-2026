@@ -7,7 +7,7 @@
 <meta name="theme-color" content="#142c25">
 <meta name="description" content="SUIさんときのこさんのランニングフォーム講習会メモ。">
 <meta property="og:title" content="SUI＆きのこ｜ランニングフォーム講習会メモ">
-<meta property="og:description" content="頭を上へ。給水で姿勢をリセット。透明な天板の下をスーッと。SUIさん・きのこさんの講習会を振り返るメモ。">
+<meta property="og:description" content="SUIさん・きのこさんの講習会を振り返るメモ。準備体操、腕振り、着地、練習ドリルを図解付きで紹介。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ksmallcedar3.github.io/running-clinic-2026/">
 <title>SUI＆きのこ｜ランニングフォーム講習会メモ</title>
@@ -42,6 +42,15 @@ figcaption { margin-top: .5rem; font-size: .95rem; color: #42584c; }
 .warmup-map figcaption { margin: 0; }
 .warmup-map ol { margin: 0; padding-inline-start: 1.4em; }
 @media (min-width: 40rem) { .pair { max-width: 34rem; } }
+.profiles { display: grid; gap: .75rem; }
+.profiles article { background: white; padding: .85rem 1rem; border-radius: .35rem; }
+.reference { display: grid; gap: .5rem; align-items: start; margin: .6rem 0; }
+.reference figure { margin: 0 0 .75rem; }
+.reference iframe { display: block; width: 100%; min-height: 200px; aspect-ratio: 16 / 9; border: 0; border-radius: .4rem; background: #142c25; }
+.source { display: block; font-size: .95rem; }
+@media (min-width: 40rem) {
+  .profiles, .reference { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 footer { border-top: 1px solid #bfc9bd; padding: 1.25rem 0 2rem; color: #42584c; font-size: .9rem; }
 </style>
 </head>
@@ -54,17 +63,24 @@ footer { border-top: 1px solid #bfc9bd; padding: 1.25rem 0 2rem; color: #42584c;
   </div>
 </header>
 <main class="wrap">
-  <section aria-labelledby="race">
-    <h2 id="race">走っているときの姿勢のヒント</h2>
-    <ul class="cues">
-      <li><h3>頭を上から引っ張られる</h3><p>疲れて頭が前に落ちてきたら、頭のてっぺんが上に引かれるイメージ。</p></li>
-      <li><h3>給水を合図に、姿勢をリセット</h3><p>飲み終わったら、頭の位置を意識し直す。周りに余裕があれば、腕を一度上げて体幹に力が入る感覚を思い出す。</p></li>
-      <li><h3>透明な天板の下をスーッと</h3><p>頭の上に透明な板があるつもりで、頭の高さを大きく変えず前へ。</p></li>
-    </ul>
+  <section aria-labelledby="instructors">
+    <h2 id="instructors">講師プロフィール</h2>
+    <div class="profiles">
+      <article>
+        <h3>SUIさん</h3>
+        <p>シンガーソングランナー®。音楽とランニングの両方で活動し、マラソン大会にゲスト出演するほか、動画でランニングやトレーニングについて発信しています。</p>
+        <a href="https://sui-official.com/">SUI 公式サイト</a>
+      </article>
+      <article>
+        <h3>木下裕美子（きのこ）さん</h3>
+        <p>ランニングコーチ。2017年の大阪マラソンで優勝（2時間34分19秒）。ランナーの目標達成をサポートしています。</p>
+        <a href="https://moshicom.com/156780">講習会の開催案内・講師紹介</a>
+      </article>
+    </div>
   </section>
 
   <nav aria-label="ページ内メニュー">
-    <a href="#warmup">準備体操</a><a href="#form">フォーム</a><a href="#drills">練習ドリル</a>
+    <a href="#warmup">準備体操</a><a href="#form">フォーム</a><a href="#drills">練習ドリル</a><a href="#posture">姿勢のヒント</a>
   </nav>
 
   <section aria-labelledby="warmup">
@@ -90,10 +106,10 @@ footer { border-top: 1px solid #bfc9bd; padding: 1.25rem 0 2rem; color: #42584c;
     <details>
       <summary>その日の状態に合わせたほぐし</summary>
       <ul>
-        <li>首を横や斜めへ傾け、反対側の手を遠くへ伸ばす。</li>
-        <li>鎖骨の下を軽くほぐし、肩を回して動きを確かめる。</li>
-        <li>内ももを軽くほぐし、足の開きや膝の向きを確かめる。</li>
-        <li>息を吐きながら体幹を左右にひねる。脇腹は片腕を上げ、反対側に倒して伸ばす。</li>
+        <li>首を横や斜めへ傾け、反対側の手を遠くへ伸ばす。<a class="source" href="https://coroptima.no/ovelser/nakke">首の横側のストレッチ（CorOptima）</a></li>
+        <li>鎖骨の下を軽くほぐし、肩を回して動きを確かめる。<a class="source" href="https://precious.jp/articles/-/34229">胸まわりをほぐす動作写真（Precious.jp）</a></li>
+        <li>内ももを軽くほぐし、足の開きや膝の向きを確かめる。<a class="source" href="https://ufit.co.jp/blogs/stretch/adductormuscle-stretch">内もものストレッチ写真（uFit）</a></li>
+        <li>息を吐きながら体幹を左右にひねる。脇腹は片腕を上げ、反対側に倒して伸ばす。<a class="source" href="https://esse-online.jp/articles/-/5558">背中や体幹を動かす体操の写真（ESSEonline）</a></li>
         <li>頭の位置を保ちながら、股関節を回したり軽く弾んだりする。</li>
       </ul>
     </details>
@@ -134,17 +150,34 @@ footer { border-top: 1px solid #bfc9bd; padding: 1.25rem 0 2rem; color: #42584c;
     <details>
       <summary>パワーポジションから軽く弾む</summary>
       <p>「疲れたなー」の姿勢を思い出す。股関節と膝を軽く曲げ、上半身を前傾させ、足裏全体に体重を乗せる。股関節を意識して10回軽く弾み、その感覚で走り出す。</p>
+      <p><a class="source" href="https://www.bbm-japan.com/article/detail/1287">パワーポジションの参考写真（BBMスポーツ）</a></p>
     </details>
     <details>
       <summary>乗り込みとスキップ</summary>
-      <p>片足を一歩前に出して体重を乗せる。慣れたら反対の脚を持ち上げる。左右5回ずつ。スキップは前から引っ張られるイメージで力を抜き、そのまま短いランへ。</p>
+      <div class="reference">
+        <p>片足を一歩前に出して体重を乗せる。慣れたら反対の脚を持ち上げる。左右5回ずつ。スキップは前から引っ張られるイメージで力を抜き、そのまま短いランへ。</p>
+        <figure>
+          <iframe src="https://www.youtube-nocookie.com/embed/xu9UqoKugSI" title="Chari HawkinsによるAスキップとBスキップの実演" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          <figcaption><a href="https://www.youtube.com/watch?v=xu9UqoKugSI">YouTubeで見る（Chari Hawkins）</a>。AスキップとBスキップの比較映像です。</figcaption>
+        </figure>
+      </div>
     </details>
     <details>
       <summary>身体の左右差を確かめる</summary>
       <p>肩は、背中で上下から手を近づけて左右の動きの違いを比べる方法が考えられる。細かな姿勢は文字起こしで確認できなかった。</p>
+      <p><a class="source" href="https://www.topendsports.com/testing/tests/shoulder-apley-scratch.htm">肩の可動域を確認する動作写真（Topend Sports）</a></p>
       <p>目を閉じて腕を振り、膝を上げて30秒足踏みするチェックも紹介された。広い場所で見守ってもらい、移動の方向だけで筋力の左右差を判断しない。</p>
     </details>
   </section>
+  <section aria-labelledby="posture">
+    <h2 id="posture">走っているときの姿勢のヒント</h2>
+    <ul class="cues">
+      <li><h3>頭を上から引っ張られる</h3><p>疲れて頭が前に落ちてきたら、頭のてっぺんが上に引かれるイメージ。</p></li>
+      <li><h3>給水を合図に、姿勢をリセット</h3><p>飲み終わったら、頭の位置を意識し直す。周りに余裕があれば、腕を一度上げて体幹に力が入る感覚を思い出す。</p></li>
+      <li><h3>透明な天板の下をスーッと</h3><p>頭の上に透明な板があるつもりで、頭の高さを大きく変えず前へ。</p></li>
+    </ul>
+  </section>
+
 </main>
 <footer>
   <div class="wrap">講習会の文字起こしをもとにした振り返り用メモです。図は動きの流れを示す模式図です。</div>
